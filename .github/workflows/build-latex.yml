@@ -41,7 +41,7 @@ jobs:
 
       - name: A1) Checkout repository code
         # WHY: Needed to access files for checks.
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         # WHY: Install TeX Live in CI in a maintainable way.
         # OBS: This action installs tlmgr and packages listed in .github/tl_packages.
         with:
@@ -51,7 +51,7 @@ jobs:
       # WHY: Install TeX Live in CI in a maintainable way
       # OBS: This action installs tlmgr, but does not install TeX packages unless specified
       - name: A2) Setup TeX Live
-        uses: TeX-Live/setup-texlive-action@eb78d21f41941476d9121e3a0abcab73265c876f # v4
+        uses: TeX-Live/setup-texlive-action@eb78d21f41941476d9121e3a0abcab73265c876f # v4.1.1
         with:
           # WHY: At minimum, install a scheme so pdflatex/latexmk exist
           # OBS: scheme-basic is the recommended minimum in the action docs
